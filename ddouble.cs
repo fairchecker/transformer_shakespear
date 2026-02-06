@@ -10,4 +10,5 @@ class Ddouble
         get => _value;
         set => _value = value;
     }
+    
 }
