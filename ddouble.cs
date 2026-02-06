@@ -1,6 +1,6 @@
 using System;
 
-class Ddouble
+public class Ddouble
 {
     private double _value;
     private double _diff;
@@ -10,5 +10,7 @@ class Ddouble
         get => _value;
         set => _value = value;
     }
-    
+
+    public static doub
+
 }
